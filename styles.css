@@ -175,7 +175,8 @@ body.menu-abierto .cabecera{color:#fff;background:transparent;box-shadow:none;ba
 .js:not(.rm) .manif{padding:0}
 .manif-pin{display:flex;align-items:center;position:relative}
 .manif .wrap{position:relative;z-index:1}
-.manif-texto{font-family:var(--f-d);font-weight:800;text-transform:uppercase;font-size:clamp(1.9rem,6.2vw,5rem);line-height:1;color:var(--azul);max-width:22ch;margin-top:6px}
+.manif-texto{font-family:var(--f-d);font-weight:800;text-transform:uppercase;font-size:clamp(1.3rem,min(6.4vw,3.4svh),4rem);line-height:1;color:var(--azul);max-width:34ch;margin-top:6px}
+@media(min-width:768px){.manif-texto{font-size:clamp(1.3rem,min(5.8vw,5.4svh),4rem)}}
 .manif-texto em{font-style:normal;color:var(--rojo-t)}
 .js:not(.rm) .manif-texto .w{color:#B9BFCC;transition:color .35s}
 .js:not(.rm) .manif-texto .w.on{color:var(--azul)}
