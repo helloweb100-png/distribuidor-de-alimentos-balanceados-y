@@ -6,7 +6,7 @@
 "use strict";
 
 /* ---- ÚNICA constante del número de WhatsApp (formato internacional sin +) ---- */
-const WA_NUMERO = "524442925872";
+const WA_NUMERO = "524443062425";
 
 window.__dab = true;
 
